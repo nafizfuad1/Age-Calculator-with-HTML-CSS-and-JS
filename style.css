@@ -1,0 +1,137 @@
+.roboto {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "roboto";
+}
+body {
+  display: flex;
+  justify-content: center;
+  margin-top: 90px;
+}
+.main-body {
+  padding: 40px 60px 60px 60px;
+  display: flex;
+  gap: 40px;
+  justify-content: space-between;
+}
+.right {
+  width: 250px;
+}
+.left {
+  flex: 1;
+  border-right: 1px solid #c9c9c9;
+}
+.container {
+  width: 1130px;
+  background: #f8f8f8;
+}
+.header {
+  background: #336699;
+  color: #ffff;
+}
+.header h2 {
+  font-size: 18px;
+  font-weight: bold;
+  padding: 20px 0 20px 60px;
+}
+.inputs-row {
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.label {
+  flex: 2;
+  text-align: end;
+}
+.inputs {
+  flex: 6;
+}
+.inputs {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+label {
+  font-size: 18px;
+  font-family: "roboto", sans-serif;
+}
+select,
+.inputs-row input {
+  background: #efefef;
+  border: 1px solid #e3e3e3;
+  padding: 20px 30px;
+  font-size: 18px;
+  border-radius: 5px;
+  appearance: none;
+}
+.calendar img {
+  width: 30px;
+}
+.year {
+  width: 60px;
+}
+.calendar {
+  background: #efefef;
+  border: 1px solid #e3e3e3;
+  padding: 15px;
+  border-radius: 5px;
+}
+.check {
+  display: flex;
+  font-size: 18px;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 30px;
+}
+.calculate-btn {
+  background: #336699;
+  padding: 20px 70px;
+  border-radius: 5px;
+  border: none;
+  color: #ffff;
+  font-weight: bold;
+}
+#recent {
+  background: #ffff;
+  width: 24px;
+  height: 24px;
+  border: 1px #e3e3e3 solid;
+  cursor: pointer;
+}
+.check-btn {
+  margin-left: 195px;
+}
+.hiddenDate {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.age-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+.result-text {
+  font-size: 20px;
+  margin-bottom: 2px;
+}
+.select-wrapper {
+  position: relative;
+}
+
+.select-wrapper img {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: #336699;
+}

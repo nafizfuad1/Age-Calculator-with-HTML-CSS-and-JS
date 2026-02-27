@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Age Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- google fonts  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h2>AGE CALCULATOR</h2>
+      </div>
+      <div class="main-body">
+        <div class="left">
+          <!-- date of birth  -->
+          <div class="inputs-row">
+            <label class="label">Date of Birth</label>
+            <div class="inputs">
+              <div class="select-wrapper">
+                <select id="dateOfBirthMonth"></select>
+                <img src="./img/down-arrow.png" alt="drop-down-img" />
+              </div>
+              <div class="select-wrapper">
+                <select id="dateOfBirthDay"></select>
+                <img src="./img/down-arrow.png" alt="drop-down-img" />
+              </div>
+              <input class="year" type="number" name="" id="dateOfBirthYear" />
+              <div class="calendar" data-type="dob">
+                <img src="./img/calender.png" alt="calender" />
+              </div>
+              <input type="date" id="dobPicker" class="hiddenDate" />
+            </div>
+          </div>
+          <!-- date to check  -->
+          <div class="inputs-row">
+            <label class="label">Age at the date of</label>
+            <div class="inputs">
+              <div class="select-wrapper">
+                <select id="targetMonth"></select>
+                <img src="./img/down-arrow.png" alt="drop-down-img" />
+              </div>
+              <div class="select-wrapper">
+                <select id="targetDay"></select>
+                <img src="./img/down-arrow.png" alt="drop-down-img" />
+              </div>
+              <input class="year" type="number" name="" id="targetYear" />
+              <div class="calendar" data-type="target">
+                <img src="./img/calender.png" alt="calender" />
+              </div>
+              <input type="date" id="targetPicker" class="hiddenDate" />
+            </div>
+          </div>
+          <div class="check-btn">
+            <div class="check">
+              <input type="checkbox" id="recent" />
+              <p>Recent date</p>
+            </div>
+            <button class="calculate-btn" id="btn">CALCULATE</button>
+          </div>
+        </div>
+        <div class="right result" id="result">
+          <!-- here will show the age details  -->
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
